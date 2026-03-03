@@ -39,3 +39,25 @@ Proyecto de Machine Learning para clasificación binaria de lluvia utilizando va
 ---
 
 ## 📁 Estructura del proyecto
+data_processed/
+notebooks/
+scripts/
+outputs/
+
+---
+
+## ⚙️ Tecnologías
+
+- Python
+- Pandas
+- Scikit-learn
+- XGBoost
+- TensorFlow
+- Matplotlib
+- Seaborn
+
+---
+
+## 👩‍💻 Autora
+Aby
+Proyecto 1° Departamental
